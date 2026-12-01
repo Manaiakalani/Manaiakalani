@@ -68,7 +68,7 @@ vibes: 🌺 Hawaiian roots · 🌲 PNW life · 🐕 doge · 🌮 tacos · 😂 m
       <br />
       <strong><a href="https://github.com/Manaiakalani/destiny-code-finder">Destiny Code Finder</a></strong>
       <br />
-      Destiny 2 emblem code finder - aggregates codes from Reddit, Blueberries.gg &amp; more. Privacy-first, no tracking.
+      Destiny 2 emblem code finder: aggregates codes from Reddit, Blueberries.gg &amp; more. Privacy-first, no tracking.
       <br />
       <a href="https://github.com/Manaiakalani/destiny-code-finder">Repo</a>
       ·
@@ -81,7 +81,7 @@ vibes: 🌺 Hawaiian roots · 🌲 PNW life · 🐕 doge · 🌮 tacos · 😂 m
       <br />
       <strong><a href="https://github.com/Manaiakalani/DuneBox">DuneBox</a></strong>
       <br />
-      🏜️ DuneBox - An epic AR sandbox with GPU water simulation, creatures, and custom themes. C++/OpenFrameworks.
+      🏜️ DuneBox: An epic AR sandbox with GPU water simulation, creatures, and custom themes. C++/OpenFrameworks.
       <br />
       <a href="https://github.com/Manaiakalani/DuneBox">Repo</a>
       ·
@@ -96,7 +96,7 @@ vibes: 🌺 Hawaiian roots · 🌲 PNW life · 🐕 doge · 🌮 tacos · 😂 m
       <br />
       <strong><a href="https://github.com/Manaiakalani/cards-against-ai">Cards Against AI</a></strong>
       <br />
-      Cards Against AI - the party game for chronically online people
+      Cards Against AI: the party game for chronically online people
       <br />
       <a href="https://github.com/Manaiakalani/cards-against-ai">Repo</a>
       ·
@@ -109,7 +109,7 @@ vibes: 🌺 Hawaiian roots · 🌲 PNW life · 🐕 doge · 🌮 tacos · 😂 m
       <br />
       <strong><a href="https://github.com/Manaiakalani/mascot-mate">mascot-mate</a></strong>
       <br />
-      Embeddable web mascot widget - Clippy, Ninja Cat &amp; Bob meet OpenAI streaming. Drag, ask, swap. Trademarks © their respective owners.
+      Embeddable web mascot widget: Clippy, Ninja Cat &amp; Bob meet OpenAI streaming. Drag, ask, swap. Trademarks © their respective owners.
       <br />
       <a href="https://github.com/Manaiakalani/mascot-mate">Repo</a>
       ·

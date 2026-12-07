@@ -193,15 +193,13 @@ vibes: 🌺 Hawaiian roots · 🌲 PNW life · 🐕 doge · 🌮 tacos · 😂 m
   </picture>
 </div>
 
-### 🐍 &nbsp;Contribution Snake
+### 🏎️ &nbsp;[Gitaway Driver](https://github.com/Manaiakalani/gitaway-driver)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manaiakalani/manaiakalani/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manaiakalani/manaiakalani/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/manaiakalani/manaiakalani/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-drive/profile.png">
+  <source media="(max-width: 640px)" srcset="./assets/contribution-drive/profile-mobile.webp">
+  <img width="960" src="./assets/contribution-drive/profile.webp" alt="A blue coupe drifts across my GitHub contribution calendar, revealing one tile per day.">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg" />

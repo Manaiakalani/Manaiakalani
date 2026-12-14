@@ -42,7 +42,7 @@ jobs:
           AUTO_PUSH: false
 
       - name: Push to stats branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
         with:
           target_branch: stats
           build_dir: profile-summary-card-output
